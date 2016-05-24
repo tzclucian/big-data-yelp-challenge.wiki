@@ -1,1 +1,1 @@
-Do Americans tend to eat out late compared to the Germans and English?
+# Do Americans tend to eat out late compared to the Germans and English?
