@@ -180,6 +180,8 @@ checkin_info_18_0 INT)
 `
 
 ## business
+1. We modified the script from their website to use a different delimiter for fields: '|'.
+2. We fixed the bad splitting of the address which only had one set of '"'
 `
 
 `
