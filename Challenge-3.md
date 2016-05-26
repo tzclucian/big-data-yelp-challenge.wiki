@@ -3,5 +3,4 @@
 | State  | NV  | FL  | NY  |
 |---|---|---|---|
 | Late checkins  |   |   |   |
-|---|---|---|---|
 | Total checkins  | 16516  |   |   |
