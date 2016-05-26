@@ -11,6 +11,6 @@
 SELECT b.state, COUNT(*) 
 FROM checkins c
 JOIN business b
-ON c.business_id = b.
+ON c.business_id = b.business_id
 GROUP BY b.state;
 ```
