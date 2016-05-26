@@ -1,5 +1,7 @@
 # How late do people within different states eat compared to others?
 
+![Stats](https://www.dropbox.com/home/_shared_pictures?preview=eating_stats.png)
+
 ## Total number of checkins per state
 
 | State |AL | AR | AZ | BW | CA | EDH | ELN | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | SCB | TX | WI | UNKNOWN |
