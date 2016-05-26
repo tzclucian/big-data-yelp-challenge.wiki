@@ -6,6 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total Checkins | 20 | 4 | 3254773 | 2141 | 127 | 56944 | 69 | 21 | 22698 | 11 | 2541 | 482055 | 23 | 3931314 | 7455 | 230834 | 134485 | 9 | 10543 | 10 | 2898 | 125763 | 6 |
 | 21:00 PM to 5:00 AM Checkins | 0 | 0 | 256430 | 753 | 21 | 11854 | 6 | 9 | 1208 | 8 | 571 | 22560 | 1 | 684737 | 800 | 10639 | 7374 | 0 | 275 | 4 | 361 | 6919 | 1 |
+| Eating 21:00 PM to 5:00 AM Checkins | 0 | 0 | 140797 | 428 | 0 | 4114 | 0 | 2 | 737 | 8 | 295 | 6863 | 1 | 316264 | 383 | 3651 | 3591 | 0 | 73 | 0 | 360 | 3856 | 1 |
 
 ## Total checkins
 ```sql
@@ -18,3 +19,9 @@ GROUP BY b.state;
 
 ## 21:00 PM to 05:00 AM checkins
 `We limited the search interval for the hours`
+
+## 21:00 PM to 05:00 AM Food checkins
+We added the following constraint:
+```
+WHERE array_contains(b.categories, "Restaurants")
+```
