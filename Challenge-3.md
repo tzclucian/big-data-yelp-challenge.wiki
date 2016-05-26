@@ -17,6 +17,4 @@ GROUP BY b.state;
 ```
 
 ## 21:00 PM to 05:00 AM checkins
-```sql
-
-```
+`We limited the search interval for the hours`
