@@ -23,6 +23,6 @@ GROUP BY b.state;
 
 ## 21:00 PM to 05:00 AM Food checkins
 We added the following constraint:
-```
+```sql
 WHERE array_contains(b.categories, "Restaurants")
 ```
