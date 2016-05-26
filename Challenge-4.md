@@ -1,1 +1,1 @@
-# In which countries are Yelpers sticklers for service quality?
+# In which state are Yelpers sticklers for service quality?
