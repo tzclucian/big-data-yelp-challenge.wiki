@@ -1,4 +1,4 @@
-# Do Americans tend to eat out late compared to the Germans and English?
+# Do people from Nevada tend to eat out late compared to the people in Florinda and New York?
 
 ## Steps
 1. Find out all business from America, Germany and English.
