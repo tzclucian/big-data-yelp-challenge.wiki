@@ -1,6 +1,6 @@
 # How late do people within different states eat compared to others?
 
-![Stats](https://www.dropbox.com/s/5k3tqgritw9yh9y/eating_stats.png)
+![Stats](https://raw.githubusercontent.com/tzclucian/big-data-yelp-challenge/master/images/challenge3.png)
 
 ## Total number of checkins per state
 
