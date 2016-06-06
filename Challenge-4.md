@@ -51,7 +51,23 @@ GROUP BY b.state;
 
 And we obtain the following results:
 
-| State | AZ | BW | CA | EDH | IL | KHL | MA | MLN | MN | NC | NV | ON | PA | QC | SC | WI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #Reviews | 7976 | 6 | 3 | 366 | 182 | 1 | 1 | 47 | 3 | 1356 | 10032 | 93 | 1190 | 869 | 63 | 581 |
+| State | AZ | BW | CA | EDH | ELN | FIF | IL | KHL | MA | MLN | MN | NC | NV | NW | ON | PA | QC | SC | WI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #Reviews | 7976 | 6 | 3 | 366 | 0 | 0 | 182 | 1 | 1 | 47 | 3 | 1356 | 10032 | 0 | 93 | 1190 | 869 | 63 | 581 |
+
+Considering the amount of reviews 'about quality' in regards to the total amount of reviews in a state, we can extract the following statistic, that shows how many reviews are 'about quality', in percentages.
+
+| State | AZ | BW | CA | EDH | ELN | FIF | IL | KHL | MA | MLN | MN | NC | NV | NW | ON | PA | QC | SC | WI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 5.20% | 0.52% | 8.82% | 9.70% | 0.00% | 0.00% | 7.93% | 16.67% | 33.33% | 7.79% | 75.00% | 5.20% | 5.94% | 0.00% | 7.83% | 6.55% | 5.77% | 6.08% | 7.12% | 
+
+Let's eliminate the states with less than 100 total reviews and put the data together:
+
+| State | AZ | BW | EDH | IL | MLN | NC | NV | ON | PA | QC | SC | WI | 
+| #reviews | 153430 | 1162 | 3774 | 2295 | 603 | 26091 | 168965 | 1187 | 18178 | 15061 | 1036 | 8161 | 
+| #quality | 7976 | 6 | 366 | 182 | 47 | 1356 | 10032 | 93 | 1190 | 869 | 63 | 581 |
+| % | 5.20% | 0.52% | 9.70% | 7.93% | 7.79% | 5.20% | 5.94% | 7.83% | 6.55% | 5.77% | 6.08% | 7.12% |
+
+We can conclude, that Yelpers most concerned with 'quality' are from 
+
 
