@@ -22,6 +22,16 @@ LIMIT 3;
 
 The `query` is designed to retrieve the first 3 **Restaurants** from each parameterized **state** `${hiveconf:STATE}` passed from the calling bash script.
 
+### Bash script
+
+```sh
+#!/bin/sh
+
+for state in AZ AR AL BW CA EDH ELN FIF IL KHL MLN NC NM NV ON PA QC RP SC SCB TX WI; do
+	hive -hiveconf STATE=$state -f challenge2.hql > "challenge2_$state.csv"
+done
+```
+
 By looking in the results we can then conclude the most popular foods for that state.
 
 ### Note
