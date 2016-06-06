@@ -11,3 +11,5 @@ GROUP BY b.city, b.attributes.Parking is not NULL;
 
 This is the base query that we used to generate the reports.
 In order to build the chart we ran it with `WHERE b.attributes.Parking is/is not NULL` 
+
+![Challenge 1 chart](https://raw.githubusercontent.com/tzclucian/big-data-yelp-challenge/master/challenge1/chart.png)
