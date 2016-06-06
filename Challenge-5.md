@@ -1,1 +1,1 @@
-# How are people from different states reviewing businesses?
+# How are people from different states reviewing the same businesses?
