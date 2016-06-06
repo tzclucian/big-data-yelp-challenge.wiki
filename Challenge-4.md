@@ -71,4 +71,7 @@ Let's eliminate the states with less than 100 total reviews and put the data tog
 
 We can conclude, that Yelpers most concerned with 'quality' are from Illinois, USA and the least concerned from Baden-Württemberg, Germany.
 
+![Quality / Total reviews](https://raw.githubusercontent.com/tzclucian/big-data-yelp-challenge/master/challenge4/chart_1.png)
+
+![% of quality reviews](https://raw.githubusercontent.com/tzclucian/big-data-yelp-challenge/master/challenge4/chart_2.png)
 
