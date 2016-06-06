@@ -2,9 +2,9 @@
 
 | State | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cuisine no. 1 | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
-| Cuisine no. 2 | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
-| Cuisine no. 3 | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 1 | Fast Food, Mexican | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 2 | Burgers, Fast Food | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
 
 ### Query
 ```sql
