@@ -64,6 +64,7 @@ Considering the amount of reviews 'about quality' in regards to the total amount
 Let's eliminate the states with less than 100 total reviews and put the data together:
 
 | State | AZ | BW | EDH | IL | MLN | NC | NV | ON | PA | QC | SC | WI | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | #reviews | 153430 | 1162 | 3774 | 2295 | 603 | 26091 | 168965 | 1187 | 18178 | 15061 | 1036 | 8161 | 
 | #quality | 7976 | 6 | 366 | 182 | 47 | 1356 | 10032 | 93 | 1190 | 869 | 63 | 581 |
 | % | 5.20% | 0.52% | 9.70% | 7.93% | 7.79% | 5.20% | 5.94% | 7.83% | 6.55% | 5.77% | 6.08% | 7.12% |
