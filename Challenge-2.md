@@ -2,9 +2,9 @@
 
 | State | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cuisines no. 1 | Fast Food, Mexican | Steakhouses | Sandwiches  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
-| Cuisines no. 2 | Burgers, Fast Food | Pizza, Italian | Burgers, Pizza  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
-| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | Italian | Burgers  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 1 | Fast Food, Mexican | Steakhouses | Sandwiches  | Delis | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 2 | Burgers, Fast Food | Pizza, Italian | Burgers, Pizza  | **no data** | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | Italian | Burgers  | **no data** | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
 
 ### Query
 ```sql
