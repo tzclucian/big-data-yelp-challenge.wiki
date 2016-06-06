@@ -2,9 +2,9 @@
 
 | State | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cuisines no. 1 | Fast Food, Mexican | Steakhouses | Sandwiches  | Delis | Barbeque | Soup, Sandwiches | Breakfast & Brunch | Soup, Sandwiches, Salad | NM | NV | ON | PA | QC | RP | SC | TX | WI |
-| Cuisines no. 2 | Burgers, Fast Food | Pizza, Italian | Burgers, Pizza  | **no data** | Sushi Bars, Japanese | **no data** | Thai | Bakeries, Breakfast & brunch, Cafes | NM | NV | ON | PA | QC | RP | SC | TX | WI |
-| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | Italian | Burgers  | **no data** | Breakfast & Brunch, Gluten-Free, American (New) | **no data** | Cafes, Chocolatiers & Shops, Speciality Food | Burgers, Sushi Bars, Asian Fusion | NM | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 1 | Fast Food, Mexican | Steakhouses | Sandwiches  | Delis | Barbeque | Soup, Sandwiches | Breakfast & Brunch | Soup, Sandwiches, Salad | Steakhouses, American (New) | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 2 | Burgers, Fast Food | Pizza, Italian | Burgers, Pizza  | **no data** | Sushi Bars, Japanese | **no data** | Thai | Bakeries, Breakfast & brunch, Cafes | **no data** | NV | ON | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | Italian | Burgers  | **no data** | Breakfast & Brunch, Gluten-Free, American (New) | **no data** | Cafes, Chocolatiers & Shops, Speciality Food | Burgers, Sushi Bars, Asian Fusion | **no data** | NV | ON | PA | QC | RP | SC | TX | WI |
 
 ### Query
 ```sql
