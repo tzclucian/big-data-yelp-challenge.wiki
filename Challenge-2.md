@@ -2,9 +2,9 @@
 
 | State | AZ | BW | EDH  | FIF | IL | KHL | MLN | NC | NM | NV | ON | PA | QC | RP | SC | TX | WI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cuisines no. 1 | Fast Food, Mexican | Steakhouses | Sandwiches  | Delis | Barbeque | Soup, Sandwiches | Breakfast & Brunch | Soup, Sandwiches, Salad | Steakhouses, American (New) | Sandwiches | Cafes | PA | QC | RP | SC | TX | WI |
-| Cuisines no. 2 | Burgers, Fast Food | Pizza, Italian | Burgers, Pizza  | **no data** | Sushi Bars, Japanese | **no data** | Thai | Bakeries, Breakfast & brunch, Cafes | **no data** | Burgers, Fast Food | Thai, Vietnamese | PA | QC | RP | SC | TX | WI |
-| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | Italian | Burgers  | **no data** | Breakfast & Brunch, Gluten-Free, American (New) | **no data** | Cafes, Chocolatiers & Shops, Speciality Food | Burgers, Sushi Bars, Asian Fusion | **no data** | Breakfast & Brunch, American (New) | Canadian (New) | PA | QC | RP | SC | TX | WI |
+| Cuisines no. 1 | Fast Food, Mexican | Steakhouses | Sandwiches  | Delis | Barbeque | Soup, Sandwiches | Breakfast & Brunch | Soup, Sandwiches, Salad | Steakhouses, American (New) | Sandwiches | Cafes | Steakhouses, American (New) | Delis, Sandwiches | Beer Garden | American (New) | Steakhouses, Brazilian | American (Traditional) |
+| Cuisines no. 2 | Burgers, Fast Food | Pizza, Italian | Burgers, Pizza  | **no data** | Sushi Bars, Japanese | **no data** | Thai | Bakeries, Breakfast & brunch, Cafes | **no data** | Burgers, Fast Food | Thai, Vietnamese | Sandwiches | French | **no data** | Ice Cream & Frozen Yogurt | **no data** | American (New) |
+| Cuisines no. 3 | Vegetarian, American (New), Mediterranean | Italian | Burgers  | **no data** | Breakfast & Brunch, Gluten-Free, American (New) | **no data** | Cafes, Chocolatiers & Shops, Speciality Food | Burgers, Sushi Bars, Asian Fusion | **no data** | Breakfast & Brunch, American (New) | Canadian (New) | American (Traditional) | Poutineries | **no data** | Breakfast & Brunch, Cafes, Southern | **no data** | American (New) |
 
 ### Query
 ```sql
