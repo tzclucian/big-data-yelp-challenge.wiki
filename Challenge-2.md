@@ -20,7 +20,7 @@ ORDER BY state ASC, total_checkins DESC, name
 LIMIT 3;
 ```
 
-The `query` is designed to retrieve the first 3 *Restaurants* from each parameterized *state* `(${hiveconf:STATE})` passed from the calling bash script.
+The `query` is designed to retrieve the first 3 **Restaurants** from each parameterized **state** `${hiveconf:STATE}` passed from the calling bash script.
 
 By looking in the results we can then conclude the most popular foods for that state.
 
