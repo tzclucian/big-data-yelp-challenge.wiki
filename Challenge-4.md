@@ -69,6 +69,6 @@ Let's eliminate the states with less than 100 total reviews and put the data tog
 | #quality | 7976 | 6 | 366 | 182 | 47 | 1356 | 10032 | 93 | 1190 | 869 | 63 | 581 |
 | % | 5.20% | 0.52% | 9.70% | 7.93% | 7.79% | 5.20% | 5.94% | 7.83% | 6.55% | 5.77% | 6.08% | 7.12% |
 
-We can conclude, that Yelpers most concerned with 'quality' are from 
+We can conclude, that Yelpers most concerned with 'quality' are from Illinois, USA and the least concerned from Baden-Württemberg, Germany.
 
 
