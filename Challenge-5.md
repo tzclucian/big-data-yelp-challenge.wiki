@@ -34,3 +34,6 @@ for state in AZ AR AL BW CA EDH ELN FIF IL KHL MLN NC NM NV ON PA QC RP SC SCB T
     hive -hiveconf STATE=$state -f challenge5.hql > "challenge5_$state.csv"
 done
 ```
+
+### Chart
+![Chart](https://raw.githubusercontent.com/tzclucian/big-data-yelp-challenge/master/challenge5/chart5.png)
